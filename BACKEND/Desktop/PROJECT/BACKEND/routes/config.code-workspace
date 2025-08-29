@@ -1,0 +1,28 @@
+{
+	"folders": [
+		{
+			"path": "../config"
+		},
+		{
+			"path": "../controllers"
+		},
+		{
+			"path": "../middlewares"
+		},
+		{
+			"path": "../models"
+		},
+		{
+			"path": "../node_modules"
+		},
+		{
+			"path": "."
+		},
+		{
+			"path": "../utils"
+		},
+		{
+			"path": "../views"
+		}
+	]
+}
